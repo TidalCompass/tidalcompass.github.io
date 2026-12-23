@@ -1,0 +1,23 @@
+{
+  "name": "Tidal Compass · South Shields",
+  "short_name": "Tidal Compass",
+  "description": "3D Beach Forecast for South Shields, Tyne and Wear, UK: tide, wind and swell together.",
+  "start_url": "/tidal-compass-south-shields/",
+  "scope": "/tidal-compass-south-shields/",
+  "display": "standalone",
+  "background_color": "#FFD700",
+  "theme_color": "#FFD700",
+  "icons": [
+    {
+      "src": "/tidal-compass-deal/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/tidal-compass-deal/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
