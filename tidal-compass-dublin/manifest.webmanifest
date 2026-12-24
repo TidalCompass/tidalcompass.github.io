@@ -1,7 +1,7 @@
 {
   "name": "Tidal Compass · Dublin",
   "short_name": "Tidal Compass",
-  "description": "3D Beach Forecast for Dublin, Ireland: tide, wind and swell together.",
+  "description": "3D Beach Forecast for Dublin, County Dublin, Ireland: tide, wind and swell together.",
   "start_url": "/tidal-compass-dublin/",
   "scope": "/tidal-compass-dublin/",
   "display": "standalone",
