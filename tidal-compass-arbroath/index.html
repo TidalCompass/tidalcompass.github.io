@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tidal Compass · Arbroath</title>
+<meta name="theme-color" content="#FFD700">
+<link rel="manifest" href="/tidal-compass-arbroath/manifest.webmanifest">
+</head>
+<body style="background:#FFD700;font-family:-apple-system,system-ui,sans-serif;color:#20243F">
+<p id="msg" style="padding:24px">Your 3D Forecast is loading - it may take up to 30 seconds…</p>
+<script>
+// Arbroath, Angus, UK: its own address (William, 23 Dec 2026). The app itself lives at /tidal-compass-deal/ and is shared by every beach:
+// this page loads it with this beach fixed, so there is only ever one copy of the app to keep up to date.
+fetch("/tidal-compass-deal/index.html", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); }).then(h => {
+  h = h.replace("<head>", '<head>\n<base href="/tidal-compass-deal/">\n<script>window.TC_BEACH = "arbroath";<\/script>\n<script src="beaches/arbroath.js?v=' + (h.match(/app\.js\?v=(\d+)/) || [])[1] + '"><\/script>')
+       .replace(/<link rel="manifest"[^>]*>/, '<link rel="manifest" href="/tidal-compass-arbroath/manifest.webmanifest">')
+       .replace(/<title>[^<]*<\/title>/, "<title>Tidal Compass · Arbroath</title>");
+  document.open(); document.write(h); document.close();
+}).catch(() => { document.getElementById("msg").innerHTML = 'Can\'t load the forecast right now. Check your signal and <a href="">try again</a>.'; });
+</script>
+</body>
+</html>
