@@ -1,7 +1,7 @@
 {
   "name": "Tidal Compass · Edinburgh",
   "short_name": "Tidal Compass",
-  "description": "3D Beach Forecast for Edinburgh, UK: tide, wind and swell together.",
+  "description": "3D Beach Forecast for Edinburgh, Midlothian, UK: tide, wind and swell together.",
   "start_url": "/tidal-compass-edinburgh/",
   "scope": "/tidal-compass-edinburgh/",
   "display": "standalone",

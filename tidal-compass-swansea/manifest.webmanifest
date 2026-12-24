@@ -1,7 +1,7 @@
 {
   "name": "Tidal Compass · Swansea",
   "short_name": "Tidal Compass",
-  "description": "3D Beach Forecast for Swansea, UK: tide, wind and swell together.",
+  "description": "3D Beach Forecast for Swansea, West Glamorgan, UK: tide, wind and swell together.",
   "start_url": "/tidal-compass-swansea/",
   "scope": "/tidal-compass-swansea/",
   "display": "standalone",

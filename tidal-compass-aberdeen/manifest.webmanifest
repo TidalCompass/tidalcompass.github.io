@@ -1,7 +1,7 @@
 {
   "name": "Tidal Compass · Aberdeen",
   "short_name": "Tidal Compass",
-  "description": "3D Beach Forecast for Aberdeen, UK: tide, wind and swell together.",
+  "description": "3D Beach Forecast for Aberdeen, Aberdeenshire, UK: tide, wind and swell together.",
   "start_url": "/tidal-compass-aberdeen/",
   "scope": "/tidal-compass-aberdeen/",
   "display": "standalone",
