@@ -1,0 +1,23 @@
+{
+  "name": "Tidal Compass · Camber Sands",
+  "short_name": "Tidal Compass",
+  "description": "3D Beach Forecast for Camber Sands, East Sussex, UK: tide, wind and swell together.",
+  "start_url": "/tidal-compass-camber-sands/",
+  "scope": "/tidal-compass-camber-sands/",
+  "display": "standalone",
+  "background_color": "#FFD700",
+  "theme_color": "#FFD700",
+  "icons": [
+    {
+      "src": "/tidal-compass-deal/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/tidal-compass-deal/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
